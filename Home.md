@@ -1,1 +1,3 @@
-Welcome to the AvatarMenuCreaterForMA wiki!
+個別具体的なユースケースについてこうするとできるよ集
+
+- [メニューを階層化したい]
